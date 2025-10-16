@@ -29,7 +29,8 @@ def main():
                 running = False
 
         engine.handle_input()
-        engine.update()
+        # Pass SCREEN so Game Over can be displayed
+        engine.update(SCREEN)
         engine.render(SCREEN)
 
         pygame.display.flip()
